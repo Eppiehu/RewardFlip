@@ -8,7 +8,7 @@ Compare two reward functions on the same GRPO completions before spending GPU ho
 
 ## Try it in 30 seconds
 
-Open `index.html` in your browser. No server, model, package installation or uploads. The four built-in examples are synthetic. Start with **Fraction parser**, then try **Format bonus**: the correct answer still gets exactly one point, but its group-relative advantage becomes negative.
+Try the [live demo](https://eppiehu.github.io/RewardFlip/) or open `index.html` locally. No server, model, package installation or uploads. The four built-in examples are synthetic. Start with **Fraction parser**, then try **Format bonus**: the correct answer still gets exactly one point, but its group-relative advantage becomes negative.
 
 ## Bring your own rewards
 
