@@ -1,0 +1,4 @@
+{"id":"fractions","prompt":"What is the probability of heads on a fair coin?","reference":"1/2, exactly","completions":["0.5","2","One half: 1/2","The probability is 2."],"before":[0,1,0,1],"after":[1,0,1,0]}
+{"id":"format-bonus","prompt":"What is 6 × 7?","reference":"42","completions":["42","<answer>41</answer>","<answer>36</answer>","<answer>49</answer>"],"before":[1,0,0,0],"after":[1,1.5,1.5,1.5]}
+{"id":"flat-group","prompt":"What is the capital of Japan?","reference":"Tokyo","completions":["Tokyo","TOKYO","tokyo","Tokyo."],"before":[1,0,0,0],"after":[1,1,1,1]}
+{"id":"restored","prompt":"Write three quarters as a decimal.","reference":"0.75","completions":["0.750",".75","0.7","75"],"before":[0,0,0,0],"after":[1,1,0,0]}
